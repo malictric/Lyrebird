@@ -24,6 +24,8 @@ Dokumentasi uji simulasi besaran arus, V=12V, R=6Ω
   <p>Hasil uji simulasi rangkaian di software Proteus 8 Professional</p>
 </div>
 
+- File Simulasi: [Lyrebird_Project.pdsprj](Lyrebird_Project.pdsprj)
+
 ## Tujuan
 
 Mendokumentasikan uji simulasi projek rangkaian elektronika
