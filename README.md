@@ -8,20 +8,22 @@
 
 ## Tentang Project
 
-Dokumentasi uji simulasi besar ampere, V=12V, R=6Ω
+Dokumentasi uji simulasi besaran arus, V=12V, R=6Ω
 
 ## Informasi Project
 
 - **Tanggal:** 14 Desember 2026
 - **Sistem Operasi:** Windows 10
 - **Perangkat:** ThinkCentre M910s
-- **Prosesor:** i7 7700
-- **RAM:** 
+- **Komponen:** Battery, Resistor, DC Ampermeter
 
 ## Isi Dokumentasi
 
-- [Logo LYREBIRD PROJECT](1Lyrebird_Red.png)
+<div align="center">
+  <img src="Lyrebird_Project_Hasil.png" width="100%" alt="LYREBIRD PROJECT HASIL">
+  <p>Hasil uji simulasi rangkaian di software Proteus 8 Professional</p>
+</div>
 
 ## Tujuan
 
-Mendokumentasikan proses cara screenshot layar di antiX Linux
+Mendokumentasikan uji simulasi projek rangkaian elektronika
